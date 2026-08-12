@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wortkarten — German Vocab</title>
+<meta name="theme-color" content="#1E2A44">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Wortkarten">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="appbar">
+    <h1 class="serif">Wortkarten</h1>
+    <div class="tagline">Goethe wordlist · SRS flashcards</div>
+    <div class="speed-row">
+      <span class="mono">Speed</span>
+      <select id="global-speed">
+        <option value="0.6">0.6×</option>
+        <option value="0.75">0.75×</option>
+        <option value="0.88" selected>0.9×</option>
+        <option value="1.0">1×</option>
+        <option value="1.2">1.2×</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <nav class="bottom">
+    <button data-view="browse" class="active"><span class="ic">📇</span>Browse</button>
+    <button data-view="review"><span class="ic">🔁</span>Review</button>
+    <button data-view="add"><span class="ic">＋</span>Add word</button>
+  </nav>
+
+  <div class="popup-overlay hidden" id="popup-overlay">
+    <div class="popup-card">
+      <div id="popup-body"></div>
+      <button class="popup-close" id="popup-close">Close</button>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
